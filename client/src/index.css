@@ -160,3 +160,19 @@
     transform: translateY(100vh);
   }
 }
+
+/* ElevenLabs Widget Customization */
+elevenlabs-convai {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+/* Hide the powered by text and improve widget appearance */
+elevenlabs-convai::part(powered-by) {
+  display: none !important;
+}
+
+elevenlabs-convai::part(container) {
+  background: transparent !important;
+  border: none !important;
+}
